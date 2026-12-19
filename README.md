@@ -1,12 +1,10 @@
-# Olá, eu sou Moisés Figueiredo 👋
+# Olá, eu sou Moisés Figueiredo 👋🇧🇷
 
-### Desenvolvedor de Software
+Sou desenvolvedor backend, técnico em Desenvolvimento de Sistemas pela ETEC.
 
-Sou desenvolvedor de software, com atuação voltada principalmente para o backend. Trabalho com Node.js e TypeScript no desenvolvimento de APIs, sistemas e soluções que conectam diferentes aplicações.
+Busco solucionar problemas reais e facilitar a vida das pessoas por meio da tecnologia.
 
-Gosto de entender como um software funciona por trás, desde sua arquitetura e estrutura até a comunicação entre sistemas e o gerenciamento de dados.
-
-Também trabalho com desenvolvimento frontend, o que me permite compreender e participar de diferentes etapas da construção de um software.
+Tenho experiência no desenvolvimento de APIs REST, implementação de regras de negócio, autenticação e autorização, validação de dados, integração entre serviços e modelagem de bancos de dados relacionais. Também trabalho com arquitetura de software, organização de código, testes automatizados, CI/CD e documentação de APIs.
 
 ---
 
@@ -33,7 +31,6 @@ Também trabalho com desenvolvimento frontend, o que me permite compreender e pa
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
@@ -76,8 +73,8 @@ O projeto foi desenvolvido de ponta a ponta, envolvendo backend, frontend, banco
 **Links:**
 
 - 🌐 [Aplicação online](https://vitrineweb-app.vercel.app/)
-- 💻 [Repositório Frontend](https://github.com/devmoisesz/vitrine-web)
 - ⚙️ [Repositório Backend](https://github.com/devmoisesz/vitrine-web-api)
+- 💻 [Repositório Frontend](https://github.com/devmoisesz/vitrine-web)
 
 ---
 
